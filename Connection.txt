@@ -1,0 +1,49 @@
+### 11\. Ultrasonic Sensor (HC-SR04) — Distance
+
+File: `ultra.py`
+
+```text
+ETS-IoT Kit        SENSOR (HC-SR04)
+5V       --->      VCC
+RPi16    --->      TRIG
+RPi18    --->      ECHO
+GND      --->      GND
+```
+
+### 12\. PIR Sensor — Person Detection (MCP23017)
+
+File: `pir.py`
+
+```text
+ETS-IoT Kit        SENSOR (PIR)
+5V       --->      VCC (5V)
+GPA0     --->      OUT (GPA0)
+GND      --->      GND
+
+GPA0 = pin 0 of MCP23017 expander at address 0x21
+```
+
+### 13\. Servo Motor
+
+File: `motor.py`
+
+```text
+ETS-IoT Kit        SENSOR (Servo)
+5V       --->      VCC (Red)
+RPi22    --->      INPUT / Signal (Orange)
+GND      --->      GND (Brown)
+```
+
+### 14\. Soil Moisture Sensor using MCP3008 (ADC)
+
+File: `soil.py`
+
+```text
+ETS-IoT Kit        SENSOR (Soil Moisture)
+5V       --->      5V (VCC)
+GND      --->      GND
+A0 (ADC) --->      A0 (MCP3008 channel 0)
+                     read by mcp.read_adc(0)
+```
+
+If you want, I can also provide all 4 Python programs (`ultra.py`, `pir.py`, `motor.py`, `soil.py`) for Raspberry Pi.
