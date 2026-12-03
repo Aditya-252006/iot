@@ -1,0 +1,284 @@
+### IoT Lab External – Important Theory Questions & Answers
+
+These are exam-ready answers in simple language, suitable for 2–5 marks and viva preparation tomorrow.
+
+### 1\. Bluetooth vs BLE
+
+![ESP32 BLUETOOTH LOW ENERGY - Fernando K Tecnologia](https://images.openai.com/static-rsc-4/WAc8oYX7gKLLop7dtDNLSQg5Nqt2d3UAwRnBH7eIS9gp-7EgqZxGsteGgMkzRC7AbiL9Cuqro3L2c1YQAcvtg8KYiOh3RNwh4Pa0Jcxlg61k8LbYHgEYIQnHM7bWv0ltNOyTZvQvHWjBiDA9dIISveWICloM51Ah9WLST7n93CH733vh7q88Oqe6EpPErz_5?purpose=fullsize)
+
+![](https://images.openai.com/static-rsc-4/W1uZYgNeSihmXQs6zkaeGUaAN4gT2bNoFlHBugKwsMGI9H-69q_QpLSjHiWa3TGaJ1nqBffaE6bbhLCC6bw7_CFboaAxM5BFRpTHxZwgC2fRIhrkbN4ST6pHuXVIsVIzli-LCyCburq_WFjpAMjBeFyHGEiXrdFaLb-jqBcfZdcA7lyJZt6Hfw3ztqNH9AIS?purpose=fullsize)
+
+![Bluetooth Technology Overview | Bluetooth® Technology Website](https://images.openai.com/static-rsc-4/UCTk1bjtXTTyRYXKWY2Q9cK-xZUNJiSKz0M3RwLYa5F633ZIaZVVXHUpFZrr_wHJfmGmMOSdpnUd-CCrT8r8FlDIM0nzNmXzOfoWfVehOubHbjD9x7SQyCOohfd62U424-GsjDsNTnDyYjPrrpWQIe5HmTRnbCvsq1tYGSJvcpDtDwwqnF5MohKlheq2drBz?purpose=fullsize)
+
+![An Introduction to Bluetooth Connectivity](https://images.openai.com/static-rsc-4/cVMoxHELqAl894YzcSyNxqo9LIkjU5HVhPHp5Z4bprf5MVfPJeZM9SzooN-pFNGgTn7rusT2J22rVEHWQY6I1xByMHcOhtfGlbeye6csG-_xPxLybPs1FSyceRLhbQ79Jok7HsnQdrKHIZrsftLX0AQ2HoS07pxdr6p7gBm6SQAHxeA5mS-JsYkRqTQAqGUX?purpose=fullsize)
+
+![Bluetooth Classic vs Bluetooth Low Energy | by Lissandra Hinojosa | Medium](https://images.openai.com/static-rsc-4/_sllOVuBN3YHTMuXkDB4gGseBpZABfNtgB74QUPMVDGjjzEiiWdt_vFMyuAAAtYDpF49aOiLq2fOS9l60f2-qfib8f-ymw960JgOIXc_qatQumoDU3XjLxAdI5n2qDarUU4RxOgjK5LLNB00pI_RJzRwj34E6GCD_xukyWH8mqv-O2HclN1lTVsIJIVuVbzi?purpose=fullsize)
+
+![Guide to Bluetooth Beacon (BLE) Asset Tracking](https://images.openai.com/static-rsc-4/qkCPsDIrnBP6AyoNNlX-acAdtb6QJIY67_E1KGQIwNvpTDB24xyHZ1XjKWUa9vMaTJqgEbBzAHTv01RNJnpArf-BEUAf02S9mO-yZboXhNqFbHlshOe-8WkBgLhpswP3vC8rOMBO74BfZGgu6H6LioNEWj9jejhzu7UGTgtwhJ-Zlu-BwyDbHRkdloFpPgs7?purpose=fullsize)
+
+| Bluetooth Classic                         | BLE (Bluetooth Low Energy)                |
+| ----------------------------------------- | ----------------------------------------- |
+| Higher power consumption                  | Very low power consumption                |
+| Designed for continuous data transmission | Designed for occasional data transmission |
+| Suitable for audio streaming              | Suitable for sensors and IoT devices      |
+| Used in speakers, headphones              | Used in fitness bands, smart sensors      |
+| BR/EDR technology                         | Bluetooth Low Energy technology           |
+
+Viva: Why is BLE preferred in IoT?
+
+BLE consumes less power, making it suitable for battery-operated IoT devices.
+
+### 2\. Is Raspberry Pi a microcontroller or a single-board computer?
+
+![Raspberry Pi 4 - 4GB | 330ohms](https://images.openai.com/static-rsc-4/d00btSmAqkQrpib1-T3oNs1TodL-hyqpILZ3ATyWwoJxVLeO60dqMpWGlP17bsRkZib4B_Tlbg2QD5e9jMNtb3cLozo-xl-m5HIz2gJ4HqPqiQWUcbb50lKTSsIlbfSFtYmI6GCRa8b0iwErfmESBLq0B5bDvq1k56C2xLye_HUFvltg1Y4Q3ZE6z_B0M-mw?purpose=fullsize)
+
+![Raspberry Pi 3 model B WiFi Bluetooth 1GB RAM 1,2GHz Sklep Botland](https://images.openai.com/static-rsc-4/GF5gkr2sA03N5jUElInJz-aKRCAAcBKBS8Nhucg_WeEkwumcS94RXB6oeHAThVu7qS96cwpn60n7qo5qVbV4LfdRDcIG2M5kgfnzd8-u0aejlk0l92TmafiIwWkdODau0SRxYtT25iDxGjmr_h0F1WcA0uxITq5nkJDSyIrUVlpBxzkPLYw_xYmrIqRVWrrV?purpose=fullsize)
+
+![Raspberry Pi Model B+ 512MB RAM : Adafruit Industries, Unique & fun DIY electronics and kits](https://images.openai.com/static-rsc-4/o-VXtAzaioDkVC_FZzOUxRjPl7FUXj09BtuK5eeUbJEwhcRB1No1xQv-OuhCB8UWtFTfDEHAfityDejimJ6JxsRdeS2AW3wZgrkOgtLD77kr9di0v6S1QO9BRpHErDvU5raKxpCrKFcgjDCRLxoZL9McOYyA0qkVkFDJVnH70TRip1fc2YPjfYWK1jMUvsoB?purpose=fullsize)
+
+Raspberry Pi is a Single Board Computer (SBC), not a microcontroller.
+
+Reasons:
+
+* It has a processor (CPU).
+
+* It has RAM and storage support.
+
+* It runs a complete operating system such as Linux.
+
+* It supports multitasking.
+
+* It can run Python, C, Java and other programs.
+
+Difference:
+
+| Raspberry Pi                   | Arduino                              |
+| ------------------------------ | ------------------------------------ |
+| SBC                            | Microcontroller board                |
+| Runs OS                        | Usually runs firmware                |
+| Supports multitasking          | Mainly executes embedded programs    |
+| Higher processing power        | Lower processing power               |
+| Supports USB, HDMI, networking | Designed for direct hardware control |
+
+### 3\. How many wires are present in a servo motor?
+
+![Servo Extension Lead 22AWG JR Male To Female Flat With Clip 500mm | Railwayscenics](https://images.openai.com/static-rsc-4/WupSqy_oVwe03qn28vWmYjhMU-sr0VojTbMewsVZbSEUDRtxW4jO17xPJpUQnRHGidQL7PmxVAliLPu1MPjOrzVfV3TXhetITJp1ZTFQtLw08TU_jrAkWeJv1P4eJl5mkVYcoO_1-nUGjOHaMPW6aIvKKPzZD12UYhyyLdJESI9XU9TKe6x0jkNKjOd0d9Ej?purpose=fullsize)
+
+![Micro-Servo motor (SG-90) for Arduino – CreateLabz Store](https://images.openai.com/static-rsc-4/6712a944fGzTjj8lRFfhsU2IEZUYwdmnXbZUpdnohBa4JVqAhNKXOJ8_cI26gPeh3sd-yY7GcN_0otEViK1HhP5X1scujFT-fnuKSJDXt5x3x9ORVh2E1bhqRqfxpXOigqGUR_h_YMPgzFB4XFN_G_RQNNo_1bnD_LFV84QvtK-IdJSh-HYG-zJQ7_aQo2Q4?purpose=fullsize)
+
+![How to Control Servo Motors with a Raspberry Pi](https://images.openai.com/static-rsc-4/YGl2FbOrk0Cgcv99qaVJKw0g8htmPBApRGklTIvusjM29eQb6ZdJnXLvSN7RV7A0533yd8kfDEcH5R5wC50UoFMuQQzdQy7ONeHd8oekqfXc9r5ufyvleAEijrmzI8_M1D97weRMNv_UqOhxoqb3RPGgYB_i9dm8gZjWJHFU9YSW5jUlqobUD8GSlLHd_Hyy?purpose=fullsize)
+
+![Mua Sg90 9g Micro Servo Motor, Miuzei Mini Small Servos Motor Kit Metal Gear for Arduino RC Car Airplane Robot (10) trên Amazon Mỹ chính hãng 2025 | Fado](https://images.openai.com/static-rsc-4/Er9Wr6MEn1_wxnRBhyS1ve46zwqR073mXsmjYQRXZD72ENbF-Jch2DcAfbWkcQdWiQC-gzkRCQF6P6Vzd5g3h3xBotmrqZ-H07vV5N2F1yIiAkpVZDPASgemYU2-BUq_lFq4Vg0jbO846L9ozgOQXIZepcPCEc5BsVGkOuCZcbIvb-KN6dAg_CK8yW4O8k0B?purpose=fullsize)
+
+![Microbit Servo Animals - teachComputing](https://images.openai.com/static-rsc-4/1EbD4haHJV4AUur_sgFzklfuQBJClvO4lCuZbyCW-j3ck16lV-mE1n--eW3uxRZ_vBQwWYnSdFjzvMdgeMZ5bwGvt3BgAOcDEwsWPHKUZ3OULMRZInbBgckU8XT67Ogd1iVKFRXllLCD18wNBW1QXODiZyi7KFgwUfJlgHXRPU05dfACAf4WFrEVdEEAuJMG?purpose=fullsize)
+
+A typical hobby servo motor has 3 wires.
+
+| Wire   | Color               | Function                 |
+| ------ | ------------------- | ------------------------ |
+| VCC    | Red                 | Power supply, usually 5V |
+| GND    | Brown/Black         | Ground                   |
+| Signal | Orange/Yellow/White | PWM control signal       |
+
+Working: The Raspberry Pi sends a PWM control signal to position the servo motor at a desired angle.
+
+Common applications: robotic arms, door locks, automation.
+
+### 4\. LoRa
+
+![Ai-Thinker Ra-02 Long Range Wireless Module Buy Online | Quartz Components
+ – QuartzComponents](https://images.openai.com/static-rsc-4/Rz9-oLNjujmiM6IxRjxJM7PTA8mCckgjJRKPBohYCd3EMi2_GFyfiM6Yf7YckopaC8oABuCu5ogSOMAKlth-L60XDe0NCvqYJ0MpQRvQV0JNUHdgL4x86UbkJ8s_Nz6ug3BD_sro7AtdmfUuL6yKGElzrxuR4kYsjM2hnmfwslSCNfVe4NRCE6sbuvllNDpf?purpose=fullsize)
+
+![Ai-Thinker LoRa wireless communication module Ra-01SH-P built-in PA 10km ultra long transmission distance SPI](https://images.openai.com/static-rsc-4/s8yG6AITrfFrcAN8Nl9ohEcvONF_GOTwI9qt2LU_FkgfnGwXMZR4dP6Eq9jfMiOTwElmR5GFJbAMQXCIhdo0Ou4MbyL5r2MMz63Tkj_yOetYwuOmMqA1IxNxoAqLYR0NyhFyijEgjHXYWgBq-Xo3icBn7Ab8ruX_IxP9EZY8JJKPb47fGLKsyS24ZXTXhGBd?purpose=fullsize)
+
+![Lora 868Mhz Long Range Module with Antenna](https://images.openai.com/static-rsc-4/Yw8mpdo-zeB7ycX50vzPancpk0BsaFbKLxQ8cObbLIlGYz0eLHUJyWTUx6SyPSE0dzHN1uF-2r8pBsU9qlq_GIBKFTFD1y6aEmus4bmRD4L8ZeDaOfePgKQTz81BgEHD6QoyL3PQ4Li_9gF6tGYxvHwgHvcbO7hFHlz3mGRiW1Z3fB5t_XVMmAQrGQGNqnx8?purpose=fullsize)
+
+![EBYTE E220-400T30D  410 -  493 Mhz 30Dbm Lora Modül 10Km Satın Al 619,20 TL | F1Depo.com](https://images.openai.com/static-rsc-4/zssZRVx1kOd6GKF4rDnjCUOOFGLwE2JQbjNeM_oNQEmocg5sEhFlz5xMNK8dkoTBMgtYEIKUMgr-KXtWZlCT7cCUtAXP644qIqckpmz_gI6HdmEv_ioBUfEZI-hWzxCU4wTEAdAbTGZNDLLKipQ3fppM2_Cfw39AFx6TCSNOmZCxOZEeVt0Am0CMZj89as24?purpose=fullsize)
+
+![2W大功率无线通讯模块 - LR1121模块 LoRa1121F33-2G4|思为无线](https://images.openai.com/static-rsc-4/nKrpIF3Xnlcb0qcfoCmJNqeLN1Bl2E5AV3Bxc8o54Ev2-gclbr7dUkB1ECVHMRTDNTqhrr2qEISyhI-jyapxnT0Ov0IcKtWQWs6oOHQpzQXVsR_XJ0ztPeyboD3hOSgqsw2wKraLU0g0NY6i1lVbwXJkZuK03iinr6TYvz5Fs_RPUkZ4JlhcvzdylZErGvZV?purpose=fullsize)
+
+![Waveshare Core1262 LF/HF LoRa Module SX1262-868M Chip LoRa Module
+ – REES52](https://images.openai.com/static-rsc-4/o61tI5LB405XXHuyI-peO6n348wEVZ_aVyWBJbUoLHGFJ9wBXUi_hbxH1jKb3JPeS5l1LVyCJFujSIAMGEoNWGfkC8jyYxcDHHeCQoLmrFxjrove0xNbMacaCv78z-gDhbu-OcdYmrqUl-e2QN5MCkNzpy-JtQyv3Zg9mbF-4OPcROHb7ymyvcIBxC30_KyA?purpose=fullsize)
+
+LoRa (Long Range) is a low-power, long-range wireless communication technology used in IoT.
+
+### Features
+
+* Long communication range.
+
+* Low power consumption.
+
+* Suitable for battery-powered devices.
+
+* Operates in unlicensed ISM frequency bands.
+
+* Low data rate.
+
+* Uses chirp spread spectrum modulation.
+
+### Applications
+
+* Smart agriculture.
+
+* Smart meters.
+
+* Remote monitoring.
+
+* Industrial IoT.
+
+LoRa vs LoRaWAN:
+
+* LoRa is the physical-layer radio technology.
+
+* LoRaWAN is the communication protocol/network architecture built on LoRa.
+
+### 5\. Zigbee
+
+![Zigbee Security 101 (Non-5G IoT Connectivity Options) - Marin Ivezic](https://images.openai.com/static-rsc-4/LMBKz4GeXCBPoooIiBulIp1TPiESGEZcDZro7f3mv3S6vjIn6gCW7iwKqtctE4ipa8-ZvphewhZLFGYWdU5fkEFKumk-FCIRavbePiqA2Re2hR9Ok9mcxrp5J-A0ltT3cWobSg6hu5IzB3IbhMYU3FwbnLZ24dDfDHAOIrb14T5Dk2i5j-To3GhqGA_yWZT4?purpose=fullsize)
+
+![PPT - Protocols in Wireless Sensor Networks PowerPoint Presentation, free download - ID:6723986](https://images.openai.com/static-rsc-4/EsnvAhNssIvCa1Kuix67HO3wPc0blOt-vG1cY9_4hDC7Fa56hKQ5vLqFAhubi1t3Dee3M6Pf7gNpbkpXcGax29BKHwYSJkY6u62FJ28chbX9FuZBqJv91mBubX66w-pTibGCm2orl1hbA8tDbUAFZu9yk0tQwdWLeK-TGzozbaCq-U3qaaqRgBbJPKkYy_r1?purpose=fullsize)
+
+![Zigbee: the network of the small things](https://images.openai.com/static-rsc-4/CMOQUYekI4bJhaclcHMYVPTw9qu3FwaLPGn6A68OnUz2h-3_wVVssXgjpXtmB4EMGhbEyIUQqPlncqc1BjLmuOxs9iFmcRs-suD9_zMy4NkmRjoWJvCfFBVSME8Biz9tu_F9FQvU5dOVF768_sh-orgjcSrF8FbFc4FlyvYl1aIuAc-66dL1ujK6wmJ1grB5?purpose=fullsize)
+
+![Framework for Sustainable Wireless Sensor Network Based Environmental Monitoring | MDPI](https://images.openai.com/static-rsc-4/keMgvsWDH4EpM1PIEuFu0VbDO6TXB5jtyrv4wAuubJsnuVhVTWG_AJbYKE22Zh9r-rusgdiZe7-rqFFUcm9aBGzcgh1ZjKQ8u91IfBWSwr5aL3hfXaxeK8nBA5bQ6oozeiXPW4S876N5z0dabPgAVXI-2kcn-bgs6LOdZGTfmrNn_B949LiUyXlBmufMoNpP?purpose=fullsize)
+
+![We now make the best repeaters](https://images.openai.com/static-rsc-4/_3y7qWufFZpWuJyaqX7p_XeSZN8iRCs7ixuMtR9Ojs1XC9FI6MbLfb4kKrQuj08QcZbK6_YOwdNc6ie7UKtfZOpLLpoGdG4kEi3i-3jZwBiArG6qQpc0wf0Kp-Zl7e9cNcx0LJyhlegeVYguatkB4Tmk7Vn8hpz6XOpewsBWZUFCGYHaZLrvWnvxhgFiS3q3?purpose=fullsize)
+
+Zigbee is a low-power, low-data-rate wireless communication protocol based on IEEE 802.15.4.
+
+### Features
+
+* Low power consumption.
+
+* Supports mesh networking.
+
+* Short-range communication.
+
+* Supports large networks of connected devices.
+
+* Suitable for sensor networks.
+
+### Topologies
+
+* Star
+
+* Tree
+
+* Mesh
+
+### Applications
+
+* Smart homes.
+
+* Lighting automation.
+
+* Industrial monitoring.
+
+* Smart energy systems.
+
+Viva: Why Zigbee instead of Wi-Fi?
+
+Zigbee consumes less power and supports mesh networking, making it useful for sensor-based IoT applications.
+
+### 6\. Difference Between MQTT and HTTP
+
+![MQTT](https://images.openai.com/static-rsc-4/GXg7Kdq-YQRRG8oCzb_Vgu_rClcrkG_5tCx8ianAX_0G5RJezynczUP128Ab_-fydb4mQGfBZbxUmFOyf82Q1nL5fFOyMijamGTLNnCsw2TD-aX7j7f5m88pqEdtgSYHEL0q1iQnsPUo9C_7jC3kzPNVM5szE1BDfAdHUEPFHDRb3YsNq6GKm1Vcaw1zMqZi?purpose=fullsize)
+
+![Introduction to MQTT - MATLAB & Simulink](https://images.openai.com/static-rsc-4/lAgWquCJjPQHfL6nR_ZhsFfuyyLSSWV2nr0C2AGsUKW_PDu_PyR2F_QRTlmJ_VHbbGYFG3mH5mPBeAGbo8ULGqJaKyTZQ_4SMWZaYIJ0SKTmgKi86v2MLoeCgqB9dJC1UzI9-bP_C0HL4P3zm1L2LxlMYm3XHTY8b8sv6VUBFncCaE8tC0Ku_NX5jhNG-neu?purpose=fullsize)
+
+![Publish/subscribe architecture in MQTT protocol. | Download Scientific Diagram](https://images.openai.com/static-rsc-4/JfwIfLgBwa8pMhPI-XSHpScIeHoY3U87mCtpa7zNsew3Zjl46rfDjztZJEqHBYk4fmbvAyvPQMZiC-DcpM6a1wo7rkejRs9EkX2G0HWCng-oA_OMQj2bmkjV5twmD5JMtL3TBJQfDeOV5ck2g918QZ4911jt6cWBWKXHW4_7bpz_7W1XokGVWOPruxqw3nQH?purpose=fullsize)
+
+![MQTT Explained: Basics, Challenges, Solutions, and Real-World Examples| ellenex](https://images.openai.com/static-rsc-4/hccizyz8EtaNDGfk9u9TQXcCOABUW3nrQqnFOvQ7rfajGCm05UQnjSfedazCmFyHY6Z8IAJN0QRK3S_1KxkQMK-w6AyEOcHNrN5n-TwEfW-b4ksPHdqIfDpHkmgoJGhM8BFyn4JG2LSIkDC3asVXNXu1Q8snEBj9qYJhvKa1Bsj-PD7wrDos-_vfGo8ykrGt?purpose=fullsize)
+
+![What is Message Queue Telemetry Transport (MQTT)? How to secure MQTT? | DevCentral](https://images.openai.com/static-rsc-4/L0HpBTwQYeYCSvguckrvm7XdeooG1AKGfbUPcOzWNCsyK-94Cbp25X-8O2QmpLmCGK_vRm6SDmg4PeN6jad12fh1nF1-wN4xCRH22Vvc4xAnxHPYpIGFQjt44aEzyS6NRCqm3Czxeqae5qNPLY8Z4uevj131bvueVuTOAORL2S9bbxQXN3jPWNP-Uk7c_Dle?purpose=fullsize)
+
+| MQTT                                    | HTTP                                     |
+| --------------------------------------- | ---------------------------------------- |
+| Message-oriented protocol               | Web communication protocol               |
+| Uses publish-subscribe model            | Uses request-response model              |
+| Lightweight                             | Comparatively heavier                    |
+| Requires MQTT broker                    | Uses web server                          |
+| Suitable for low-bandwidth IoT          | Suitable for web applications and APIs   |
+| Supports efficient continuous messaging | Usually client requests, server responds |
+
+MQTT: Message Queuing Telemetry Transport.
+
+HTTP: Hypertext Transfer Protocol.
+
+Viva: Why is MQTT preferred in IoT?
+
+MQTT has low overhead, consumes less bandwidth and supports efficient communication between IoT devices.
+
+### 7\. Analog vs Digital Output for Soil Moisture Sensor
+
+![Soil Moisture Sensor Module for Arduino & Plant Monitoring
+ – Maisonup](https://images.openai.com/static-rsc-4/FiV0fkCTwpFUdql3PnUi8qQvM1X2_y4v653Aselx0xW2mKFLLksXLWfYEyQjQV7rnuSa4Mz2UtAQ3igltU9756QbDTfa-e4fpIGnyzVBAj9IIyqmR6DD0NF_3xLBGZyDkVphhqzbO-MY_zOVry1ArQbnAVupC3RmLoc1NWpL7ZKWetyfQwF_hySoD-6wEgu0?purpose=fullsize)
+
+![Buy Soil Moisture Sensor Module Online
+ – Robocraze](https://images.openai.com/static-rsc-4/vgKTvgrH0k-iD15IoxsfDT5B67KtqC_2hu8wOCe2D0y8yj2boDhLa9yLx5L3tTiFOv9aJCoOND3fWpIwbBsRL_kfo8y2xCElxIDETsAoXwPix7W_DUKtdN4RxciYBAiG7vPAqcauYwHBTgGu6haRnoihPEVbKj87hl4MxRP50sszWUV68mUcYsjhiu-AQGBH?purpose=fullsize)
+
+![Interfacing Soil Moisture Sensor with Raspberry Pi 4 - The Engineering Projects](https://images.openai.com/static-rsc-4/r-paXPjt8ogN3caiShvaLMonjh5K79St8AYsscq13DrkHGf5qGQFzYKhpa3iBSpZDHB5v-P9C9OLiK5JtmXZ_ekijFg_m7wfMWQpq80-LTjxahmOpHK3H5rWhh39EcUu9UZ2YpqzA7WsvMMna5zXq3M4ikeReNIHAGf7O-JJdcIrLgbgK83LgGv250ak3aSW?purpose=fullsize)
+
+![MODULO SENSOR DE HUMEDAD DE SUELO HD-38 HIGROMETRO ANTICORROSIVO – Safetyprice Electronics](https://images.openai.com/static-rsc-4/FyYuRg3y2SYCBxOxBkhWY0FEKadOMwo99ttIN6D0H8mCj7AdnAoolYPxwveF96dKYn4uKCvJN8rsig1khqhBso9FGWQ9EwePbS83Ga8Wu-o02wFTKkPXD8SO3EkGnNHSYz3YB252ocXRGk2nZkrMimhU21VsmWbWEJsqBMWAZxiNkkk1X7U_2Z6lcmFRtfCO?purpose=fullsize)
+
+![SENSOR DE HUMEDAD DEL SUELO YL69 HIGRÓMETRO PARA ARDUINO](https://images.openai.com/static-rsc-4/Jpp5B2t7iv2A07Lodh2EsKmKLN2OnboMeM-RziXEi4TSw52dy0-bs5awieuo2lJhchQEFb52yPKIKFymUKBiYS6cX_DQWFWRgLB08gVL2OABbPtG_0CtS9g0IGj8Ybap-YyoAWqW5g3t0xyRK9sLlsrub6joZAk4h8yaih8MTO0jAOeG4YTtFT2iOCrN8BYs?purpose=fullsize)
+
+![Buy Soil moisture sensor Botland - Robotic Shop](https://images.openai.com/static-rsc-4/g-z9t3WXl0O4mqmJI2kUkjWrE47uqB1WbYQBXMxIkNB0D_hVr5eJ9YCYVVpKg-kAXQqT9g8fBSLnfPrYW6EkFAWO7jNINFIcnoW_MaZmm7MEf3lsTuq-Wjuxr47MLDehO-BbjkFw38IDgyPzEO342-em1gcEgL7OmVQ0j0vn8SxfyV4C-EMFUa_QqxZLnuqs?purpose=fullsize)
+
+| Analog Output (AO)                | Digital Output (DO)                            |
+| --------------------------------- | ---------------------------------------------- |
+| Gives continuous voltage          | Gives HIGH or LOW                              |
+| Indicates varying moisture levels | Indicates whether moisture crossed a threshold |
+| Connected to ADC                  | Can connect to digital GPIO                    |
+| More detailed measurement         | Simple wet/dry detection                       |
+| Requires ADC with Raspberry Pi    | No ADC required                                |
+
+Important: Raspberry Pi does not have built-in analog input pins. An ADC such as MCP3008 is needed to read analog soil moisture values.
+
+Viva: Which output is better for measuring soil moisture?
+
+Analog output is better because it provides varying readings that can be used to estimate moisture level.
+
+### 8\. ThingSpeak
+
+![Gallery | Heart Rate Monitor on Thingspeak IoT platform | Hackaday.io](https://images.openai.com/static-rsc-4/tOX15nWP6ExnhUG4wUdrPrE5kje6R7-4RjD3AzpGN8I7tc9wyxNun401W7xDZnQ1ofhCVqb_oMo304IAdcZDo-Y8GhQ6uEXu-aV4Ti0vn6yUkNfwQ1T-KIDS-R6fRpjUgMvPMys_EvjzgXcWvz4GKV_oB84naohJnpGDoeGlP8RA-a2ySPN2ZNXgd6CjfWEy?purpose=fullsize)
+
+![Advanced IoT Data Processing with ThinkSpeak - Embedded Computing](https://images.openai.com/static-rsc-4/l4LeioK7aB5iC-UaAhl759-qgraIU_50JqUqG0VqpA3efeCp1IFye_9fzzIix3vNGMnGNJQt2g0Z6by5f1grnGLucOJ1oVbdOyF4sE_PibLP_mczOFbk4dcJgPCGbuFIBj1jSRVuO5im_Hn7rE4bSUGTef7vG6QfxLh3O5dRzUmjwkvgvbSsNfTMsq9IeQZy?purpose=fullsize)
+
+![Internet of Things Experiment Guide - SparkFun Learn](https://images.openai.com/static-rsc-4/7QiQiP6JqA3bmsMIbqLh-4GKEkGokz8qft29j0mr4jfwLLTqDY1nWMPk6-pLthBUsfc7eFCGi8gcvxCPTYIGa3d9MyooCahqZXWZL5LUuo8aBw8MpPiQpc7Q9_jeuYSMEuEw2s_qg_ZH5GDNmRZb4p7sHhFx-dtFaWhSmMV_TVe_KTJd6M3EZfimOmgNj41t?purpose=fullsize)
+
+![WisBlock IoT Education Kit - Movement Detection Quick Start Guide | RAKwireless Documentation Center](https://images.openai.com/static-rsc-4/iO6yQccHiJHUrkrbYHb1Xyo79BpdYq3HTBgfo7vs1OlyliCUWfhcoeaQceRsD5JJcrzRtQylOhzdSxl5M6cQgfpF4qHjK_laFPjDSK5ByqxoguP1_Er4XPZCY6Dfwn4rYqHPdSIhN75E8rYpVq55314OO0fn74IU7E1qQfkJ09wk-7UyRHXD7H62vIwWK3nw?purpose=fullsize)
+
+![Explore your IoT data with ThingSpeak and MATLAB » Loren on the Art of MATLAB - MATLAB & Simulink](https://images.openai.com/static-rsc-4/IBYrHMM2zMZw2Bjw8-dq71J5oQpQ2IjAKTcuHLW_Ju7U0RzWtcGcS0ip2qYgzHyPaBMSO4cSGo6QUzhNZlf_PO7j9nQX_3cB20LBJA5zNG9xulOv4fhSZRIZifh00fNDStWgEDmgR7swQ4qPdgm9h_6iDOsVq6miKodLueK2qkLnLx2vn9lqKKAVK9HcZAPO?purpose=fullsize)
+
+![Internet of Things - MATLAB & Simulink](https://images.openai.com/static-rsc-4/Nh3gNo77T5wRz-GRFTYRwHpM5Fm_FjIooGYIF2VuqGCuEy1RfwQv5smwAOU1vTEN1yHA8aUr9-Kwj-3_qlZP18RJFf29JvI-a6U8-h0NiX7AwYz1KqoblcE-pQ5vsN6Mx1dy_ovQS7PXZCxiN9nx8mB5qp3tARo8nOvkkm547DqfsFlFsHr20V4-v_KUIqHw?purpose=fullsize)
+
+![The Data Science Behind BBQ » Internet of Things - MATLAB & Simulink](https://images.openai.com/static-rsc-4/Y4Xo_CWG4cr7_huWns-gsJpBeamMuaTdYs8J9AywxJIl0-ZhIVRwWWifFBZQN_4CRK85odTGjtcrWajwVO4FpqJhPIww5lSFnsc5d6_rIpXi3EA27X5OrW2wEMfuV3SLadvQbopriS2WDk2F09bN0WeJZ1EAekCSIgGPI4epc1CnhwJoGVqmZtqEghxQFzYs?purpose=fullsize)
+
+![ECG Signal Processing Using STMicroelectronics Nucleo Board - MATLAB & Simulink](https://images.openai.com/static-rsc-4/OyVHToIYu2ge1IsAbe1XS-bYkkjpMJWFwdKh2TtcpofPofmpchKa2SI7650utxY9iWQYpRz3RGRJJ53CWq0CVF49cyOYOCT7ca_Ef-mV1OKaouZlyHSXLUQ6RHDLNkp9KDotrhWVOEJ2d98o5xCHlP8OTmbQN7uKf-qWDDppfp-Kp3cZGKd7V3U-fO05irtA?purpose=fullsize)
+
+ThingSpeak is a cloud-based IoT analytics platform used to collect, visualize, analyze and store sensor data.
+
+### Features
+
+* Collects sensor data.
+
+* Stores data in channels.
+
+* Displays graphs and dashboards.
+
+* Supports MATLAB analysis.
+
+* Allows IoT device integration.
+
+* Supports HTTP and MQTT communication.
+
+### Working
+
+* Sensors collect data.
+
+* Raspberry Pi reads sensor values.
+
+* Data is sent to ThingSpeak through the internet.
+
+* T
